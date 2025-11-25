@@ -1,0 +1,12 @@
+PORT=8080
+MODO_PERSISTENCIA=FS    #'FS', 'MONGODB'
+#FS
+NOMBRE_ARCHIVO=palabras.json
+#MONGODB
+STRCNX=mongodb://localhost:27017
+BASE=ejercicios
+COLECCION=palabras
+#VALIDACIONES
+VALIDACIONES={"palabra": { "type": "string", "alphanum": true, "min": 1, "max": 15, "required": true }}
+#ATRIBUTO DEL SCHEMA A CONCATENAR EN EL GET
+GET_ATRIBUTO=palabra
