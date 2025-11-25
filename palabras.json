@@ -1,0 +1,42 @@
+[
+	{
+		"id": "8b599795-9880-4990-ac69-25d8ccb384e0",
+		"palabra": "Hola",
+		"timestamp": 1763843147194
+	},
+	{
+		"id": "a8250110-8ac5-41bf-89b1-4988963bf1f6",
+		"palabra": "que",
+		"timestamp": 1763843155880
+	},
+	{
+		"id": "fd671016-39cf-4e35-9303-61796f0a3ba4",
+		"palabra": "tal",
+		"timestamp": 1763843159984
+	},
+	{
+		"id": "1c5dd452-e33b-4207-bcb5-cc6a2f7b65ec",
+		"palabra": "Como",
+		"timestamp": 1763843193433
+	},
+	{
+		"id": "448808b1-3ada-4e70-b834-748967cdb7b0",
+		"palabra": "estas",
+		"timestamp": 1763843204866
+	},
+	{
+		"id": "95853dc0-af71-4495-af2f-a6d6e2e10474",
+		"palabra": "De",
+		"timestamp": 1763843249795
+	},
+	{
+		"id": "e935b2dc-92fa-403e-b97d-600767a6b8b4",
+		"palabra": "nuevo",
+		"timestamp": 1763843256310
+	},
+	{
+		"id": "4f1e0525-a6ea-44bf-af37-0e317d2bc15c",
+		"palabra": "aqui",
+		"timestamp": 1763843260387
+	}
+]
